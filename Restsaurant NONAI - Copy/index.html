@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title> Restaurant Nonai</title>
+	<meta charset="utf-8">
+	<meta name="author" content="Bota Mihai Nicolae">
+	<meta name="keywords" content=" ">
+	<meta name="description" content="  ">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+
+	<style>
+		body {
+			background-color: #905e47;
+			font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+			color: #ffffff;
+
+			.card-clear {
+				background-color: transparent;
+				border: transparent;
+				flex: 1;
+				text-align: left;
+
+			}
+
+			.meniu {
+				background-color: #fbd4b7;
+				border: solid #95400885;
+				padding: 10px;
+				text-align: center;
+				border-radius: 5%;
+			}
+
+
+
+			.footer-design {
+				background-color: #6d3318;
+				padding: 20px;
+			}
+
+			.recenzie {
+				background-color: #f7dfb2;
+				border: solid #d89d06;
+				padding: 10px;
+				text-align: left;
+				border-radius: 5%;
+			}
+
+			.carousel-color {
+
+				background-color: #6d331873;
+
+			}
+
+			.card-text {
+				background-color: transparent;
+				border: transparent;
+				text-align: left;
+				font-size: 20px;
+			}
+
+			.card-li {
+				text-align: center;
+			}
+
+
+
+
+
+		}
+	</style>
+
+
+</head>
+
+<body>
+	<header class="sticky-top navbar-design">
+		<nav class="navbar navbar-expand-lg bg-body-tertiary">
+			<div class="container-fluid">
+				<a class="navbar-brand" href="index.html"><img src="Logo.png" alt="Logo restaurant"
+						height="20px">Restaurant NONAI</a>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+					data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+					aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="navbarNavDropdown">
+					<ul class="navbar-nav">
+						<li class="nav-item">
+							<a class="nav-link active" aria-current="page" href="#noi">Despre noi</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link active" aria-current="page" href="#Recenzii">Recenzii</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="#Program">Program</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="#Contact">Contact</a>
+						</li>
+						</li>
+						<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+								aria-expanded="false">
+								Menu
+							</a>
+							<ul class="dropdown-menu">
+								<li><a class="dropdown-item" href="#Supe">Supe</a></li>
+								<li><a class="dropdown-item" href="#Garnituri">Garnituri</a></li>
+								<li><a class="dropdown-item" href="#Carne">Carne/Soia</a></li>
+								<li><a class="dropdown-item" href="#Pizza">Pizza</a></li>
+								<li><a class="dropdown-item" href="#Sushi">Sushi</a></li>
+								<li><a class="dropdown-item" href="#Băuturi">Băuturi</a></li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+	</header>
+
+	<div class="carousel-color">
+		<div class="container">
+
+			<div id="carouselExampleCaptions" class="carousel">
+				<div class="carousel-indicators">
+					<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+						aria-current="true" aria-label="Slide 1"></button>
+					<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+						aria-label="Slide 2"></button>
+					<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+						aria-label="Slide 3"></button>
+					<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"
+						aria-label="Slide 4"></button>
+					<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4"
+						aria-label="Slide 5"></button>
+				</div>
+
+				<div class="carousel-inner">
+					<div class="carousel-item active">
+						<img src="Interior 1.jpg" class="d-block w-100" alt="Interior restaurant">
+						<div class="carousel-caption d-none d-md-block">
+							<h3>Comfort</h3>
+						</div>
+					</div>
+					<div class="carousel-item">
+						<img src="interior 2.jpg" class="d-block w-100" alt="Interior restaurant 2">
+						<div class="carousel-caption d-none d-md-block">
+							<h3>Eleganță</h3>
+						</div>
+					</div>
+					<div class="carousel-item">
+						<img src="Bucătăria.jpg" class="d-block w-100" alt="Bucătăria 1">
+						<div class="carousel-caption d-none d-md-block">
+							<h3>Calitate</h3>
+						</div>
+					</div>
+					<div class="carousel-item">
+						<img src="Mese.jpg" class="d-block w-100" alt="Mese">
+						<div class="carousel-caption d-none d-md-block">
+							<h3>Prestigiu</h3>
+						</div>
+					</div>
+					<div class="carousel-item">
+						<img src="mâncare.jpg" class="d-block w-100" alt="Mâncare">
+						<div class="carousel-caption d-none d-md-block">
+							<h3>Deliciu</h3>
+						</div>
+					</div>
+				</div>
+				<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+					data-bs-slide="prev">
+					<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+					<span class="visually-hidden">Previous</span>
+				</button>
+				<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+					data-bs-slide="next">
+					<span class="carousel-control-next-icon" aria-hidden="true"></span>
+					<span class="visually-hidden">Next</span>
+				</button>
+
+			</div>
+
+			</button>
+		</div>
+	</div>
+
+
+
+
+	<div class="container">
+
+		<hr>
+
+		<h2 id="noi"> Despre noi </h2>
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-8 col-md-6 col-sm-12">
+					<div class="card-text">
+						<p>La Restaurant NONAI, nu suntem doar un restaurant, suntem o familie!
+							O familie construită în jurul pasiunii pentru gust, ospitalitate și bucuria de a aduce
+							oamenii
+							împreună la aceeași masă. De peste 25 ani, pregătim cu drag preparate care încântă
+							simțurile. Meniul nostru reunește gusturi pentru toate preferințele: de la
+							preparate inspirate din bucătăria italiană până la sushi proaspăt pregătit.
+						</p>
+
+						<p> Descoperiți un refugiu unde gastronomia de excepție întâlnește confortul desăvârșit.
+							Restaurantul nostru aduce în prim-plan delicii culinare, combinând tradiția cu inovația în
+							preparatele noastre, într-un cadru elegant. Situat într-un decor captivant, vă oferim o
+							experiență unică de cazare, unde luxul și ospitalitatea crează amintiri de neuitat. Vă
+							așteptăm
+							să savurați momentele speciale, într-un loc unde fiecare detaliu a fost gândit pentru a vă
+							încânta simțurile.</p>
+					</div>
+				</div>
+				<div class="col-lg-4 col-md-6 col-sm-12">
+					<img src="Bucătăria 2.jpg" alt="" height="400px">
+
+				</div>
+			</div>
+		</div>
+
+		<hr>
+
+		<div>
+			<h2>MENIU</h2>
+			<div class="row row-cols-1 row-cols-md-3 g-4">
+				<div class="col-lg-4 col-md-6 col-sm-12">
+					<div class="card meniu h-100">
+						<div class="card-body">
+							<h3 id="Supe" class="card-title">Supe/Ciorbe</h3>
+							<img src="supă.jpg" class="card-img-top" alt=" Meniu supă">
+							<hr>
+							<ul class="card-clear">
+								<li>Supă de pui. . . . . . . . . . . . . . . . . . .15 lei</li>
+								<li>Supă de cartofi. . . . . . . . . . . . . . . .16 lei</li>
+								<li>Supă de varză. . . . . . . . . . . . . . . . .17 lei</li>
+								<li>Ciorbă de burtă. . . . . . . . . . . . . . . 16 lei</li>
+								<li>Ciorbă rădăuțeană. . . . . . . . . . . . 18 lei</li>
+								<li><span class="badge text-bg-secondary">nou</span>Ciorbă de legume. . . . . . . . .15
+									lei</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-4 col-md-6 col-sm-12">
+					<div class="card meniu h-100">
+						<div class="card-body">
+							<h3 id="Garnituri" class="card-title">Garnituri</h3>
+							<img src="Garnituri.jpg" class="card-img-top" alt="Meniu garnituri">
+							<hr>
+							<ul class="card-clear">
+								<li>Pâine. . . . . . . . . . . . . . . . . . . . . . . . . 3 lei</li>
+								<li>Foccacia. . . . . . . . . . . . . . . . . . . . . . .8 lei</li>
+								<li>Bruschette. . . . . . . . . . . . . . . . . . . .12 lei</li>
+								<li>Carttofi pai. . . . . . . . . . . . . . . . . . . 11 lei</li>
+								<li>Cartofi wedges. . . . . . . . . . . . . . . . 13 lei</li>
+								<li><span class="badge text-bg-secondary">nou</span>Orez. . . . . . . . . . . . . . . .
+									. . . . .12 lei</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-4 col-md-6 col-sm-12">
+					<div class="card meniu h-100">
+						<div class="card-body">
+							<h3 id="Carne" class="card-title">Carne/Soia</h3>
+							<img src="Carne.jpg" class="card-img-top" alt="Meniu carne">
+							<hr>
+							<ul class="card-clear">
+								<li>Aripi de pui. . . . . . . . . . . . . . . . . . . 14 lei</li>
+								<li>Crispy strips. . . . . . . . . . . . . . . . . . 15 lei</li>
+								<li>Cotlet de porc. . . . . . . . . . . . . . . . . 17 lei</li>
+								<li>Friptură de vită. . . . . . . . . . . . . . . .19 lei</li>
+								<li><span class="badge text-bg-secondary">nou</span>Tofu. . . . . . . . . . . . . . . .
+									. . . . .12 lei</li>
+								<li>Soia prajită. . . . . . . . . . . . . . . . . . . 13 lei</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-4 col-md-6 col-sm-12">
+					<div class="card meniu h-100">
+						<div class="card-body">
+							<h3 id="Pizza" class="card-title">Pizza</h3>
+							<img src="pizza.jpg" class="card-img-top" alt="Meniu pizza">
+							<hr>
+							<ul class="card-clear">
+								<li>Pizza Margherita. . . . . . . . . . . 34/40 lei</li>
+								<li>Pizza California. . . . . . . . . . . . 35/41 lei</li>
+								<li>Pizza Kebab. . . . . . . . . . . . . . . 37/43 lei</li>
+								<li><span class="badge text-bg-secondary">nou</span>Pizza Hawaii. . . . . . . . . .
+									35/41 lei</li>
+								<li>Pizza Picantă. . . . . . . . . . . . . . 37/43 lei</li>
+								<li>Pizza Vegană. . . . . . . . . . . . . . 34/40 lei</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-4 col-md-6 col-sm-12">
+					<div class="card meniu h-100">
+						<div class="card-body">
+							<h3 id="Sushi" class="card-title">Sushi</h3>
+							<img src="sushi.jpg" class="card-img-top" alt="Meniu sushi">
+							<hr>
+							<ul class="card-clear">
+								<li>Sushi Bar. . . . . . . . . . . . . . . . . . . .120 lei</li>
+								<li>Sushi Maki. . . . . . . . . . . . . . . . . . . 75 lei</li>
+								<li>Sushi Nigiri. . . . . . . . . . . . . . . . . . . 80 lei</li>
+								<li>Sushi Sashimi. . . . . . . . . . . . . . . . .85 lei</li>
+								<li>Sushi cu soia. . . . . . . . . . . . . . . . . .80 lei</li>
+								<li><span class="badge text-bg-secondary">nou</span>Sushi cu avocado. . . . . . . . . 70
+									lei</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-4 col-md-6 col-sm-12">
+					<div class="card meniu h-100">
+						<div class="card-body">
+							<h3 id="Băuturi" class="card-title">Băuturi</h3>
+							<img src="Băuturi.jpg" class="card-img-top" alt="Meniu Băuturi">
+							<hr>
+							<ul class="card-clear">
+								<li>Bere Heinken/Estrella Galicia. . . 15 lei</li>
+								<li><span class="badge text-bg-secondary">nou</span>Bere Guiness. . . . . . . . . . . .
+									. 23 lei</li>
+								<li>Vin/Șampanie. . . . . . . . . . .75 lei/sticla</li>
+								<li>Cocktails. . . . . . . . . . . . . . . . . . . . . 25 lei</li>
+								<li>Limonadă/fresh de portocale. . . 10 lei</li>
+								<li>Coca-Cola/Fanta/Sprite/apă. . . . . 5 lei</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<hr>
+
+		<h2 id="Recenzii">Recenzii</h2>
+
+		<div class="row row-cols-1 row-cols-md-3 g-4">
+
+			<div class="col-lg-3 col-md-6 col-sm-12">
+				<div class="card recenzie h-100">
+					<div class="card-body">
+						<h4>@Cornel2639:</h4>
+						<h7>5/5 stele</h7>
+						<p>
+							Un loc unde se mănâncă excelent! Am fost plăcut surprins de porțiile generoase și de gustul
+							mâncării, totul a fost proaspăt și foarte bun. Pe lângă mâncarea de nota 10, am apreciat
+							mult amabilitatea personalului, care ne-a servit cu drag. Felicitări!
+						</p>
+					</div>
+				</div>
+			</div>
+			<div class="col-lg-3 col-md-6 col-sm-12">
+				<div class="card recenzie h-100">
+					<div class="card-body">
+						<h4>@Ella_ale:</h4>
+						<h7>4/5 stele</h7>
+						<p>Restaurantul are un design modern, curat si bine aerat.
+							Personalul este rapid si amabil, servirea se face destul de repede fara sa astepti ore pana
+							sa fi servit.
+							Preturile sunt corecte pentru ceea ce ofera.
+							Sushi-urile sunt TOP!!! </p>
+
+					</div>
+				</div>
+			</div>
+			<div class="col-lg-3 col-md-6 col-sm-12">
+				<div class="card recenzie h-100">
+					<div class="card-body">
+						<h4>@ElRadu:</h4>
+						<h7>?/5 stele</h7>
+						<p>
+							Mâncare foarte bună și cei mai amabili ospătari!
+						</p>
+
+					</div>
+				</div>
+			</div>
+			<div class="col-lg-3 col-md-6 col-sm-12">
+				<div class="card recenzie h-100">
+					<div class="card-body">
+						<h4>@Gabriela_bby:</h4>
+						<h7>5/5 stele</h7>
+						<p>Mâncare foarte gustoasă, atmosferă plăcută și personal amabil. Preparatele sunt bine
+							prezentate, iar serviciile sunt de calitate. Un loc frumos în care revenim cu plăcere.
+							Recomand! </p>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<hr>
+
+		<h2 id="Program">Program</h2>
+		<div class="container">
+			<div class="row row-cols-1 row-cols-md-3 g-4">
+				<div class="col-lg-6 col-md-6 col-sm-12">
+
+					<div class="card-text">
+						<p>
+							Luni – Joi: 12:00 – 22:00
+						</p>
+						<p>
+							Vineri – Sâmbătă:12:00 – 02:00
+						</p>
+						<p>
+							Duminică 12:00 – 20:00
+						</p>
+					</div>
+				</div>
+				<div class="col-lg-6 col-md-6 col-sm-12">
+				<div class="card-text">
+					<h4>Adresă:</h4>
+					<p> Str. Republicii 109, 400000 Cluj-Napoca</p>
+				</div>
+				</div>
+
+			</div>
+
+
+		</div>
+		<hr>
+
+	</div>
+
+
+
+	<footer>
+		<div class="footer-design">
+			<div class="container">
+				<h4 id="Contact">Contact:</h4>
+				<div class="footer-design">
+					<div class="row ">
+						<div class="card-clear">
+							<h5> Telefon fix:</h5>
+							<p>+40261554551</p>
+						</div>
+						<div class="card-clear">
+							<h5> Telefon mobil:</h5>
+							<p> +40770876554</p>
+						</div>
+						<div class="card-clear">
+							<h5> Follow us:</h5>
+							<div class="row card-clear">
+								<div class="card-clear">
+									<a href="https://www.instagram.com/"><img src="instagram.png" class="card-img-top "
+											alt="buton Instagram"></a>
+								</div>
+								<div class="card-clear">
+									<a href="https://www.tiktok.com/en/"><img src="tiktok.png" class="card-img-top"
+											alt="buton TikTok"></a>
+								</div>
+								<div class="card-clear">
+									<a href="https://www.youtube.com/"><img src="youtube.png" class="card-img-top"
+											alt="YouTube"></a>
+								</div>
+								<div class="card-clear">
+									<a href="https://web.whatsapp.com/"><img src="whatsapp.png" class="card-img-top"
+											alt="buton WhatsApp"></a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<hr>
+			<p> Copyright &copy;Human.made.HOTELS</p>
+		</div>
+	</footer>
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+		crossorigin="anonymous"></script>
+
+</body>
